@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0485-max-consecutive-ones](https://github.com/prajwal2867/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [1672-richest-customer-wealth](https://github.com/prajwal2867/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Matrix
 |  |
